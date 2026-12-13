@@ -51,12 +51,7 @@ The method: fix a task set (split into tuning and held-out tasks), change one va
 
 ## Next
 
-Round 2 is not chosen yet. The candidates, all on local models at $0:
-
-1. **Speed:** turn off or limit the model's thinking, cap output length, and shorten the system prompt and tool descriptions.
-2. **Quality:** a revised prompt that tells the agent to check the audit log first when asked why an order is stuck.
-3. **Measurement:** 10+ runs per task, or a fixed temperature and seed with paired comparison, plus a fresh held-out set.
-4. **Routing and retries:** retest only once both models can stay loaded, or after adding fault injection to the baseline.
+Round 2 is not chosen yet. The candidate directions are speed, quality, measurement, and a retest of routing and retries, all on local models at $0.
 
 ## Status
 
