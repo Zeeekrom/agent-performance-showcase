@@ -49,10 +49,6 @@ The method: fix a task set (split into tuning and held-out tasks), change one va
 - **One held-out task has a misleading order ID.** It was left as is after the results were seen; the next held-out set will rename it.
 - **Two planned items were dropped.** Retrieval caching: repeating each task five times would make cache hits look better than real traffic would. Bounded retries: no faults were injected, so retries would never fire.
 
-## Next
-
-Round 2 is not chosen yet. The candidate directions are speed, quality, measurement, and a retest of routing and retries, all on local models at $0.
-
 ## Status
 
 Round 1 complete on 13 December 2026: 4 groups, 240 samples, all on local models, $0. Round 2 has not started. No code is published here. Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
