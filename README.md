@@ -4,6 +4,8 @@
 
 **Tune it, and prove it got better**
 
+> **Reading room (invite only):** fuller design notes, diagrams, data and selected code excerpts. [Sign in with your email →](https://invite.evanh.dev/t6/) · [No invite yet? Request access](https://invite.evanh.dev/request/)
+
 Round 1 is done. Three common tuning changes were tested on a real multi-tool agent loop. None of them proved a gain, and the measurements show why: about 97% of the time goes to the model's own generation, not to tools or context.
 
 ## The idea
