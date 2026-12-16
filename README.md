@@ -2,9 +2,19 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Tune it, and prove it got better**
+**Tune it, and prove it got better.** Research; round 1 done.
 
 Round 1 is done. Three common tuning changes were tested on a real multi-tool agent loop. None of them proved a gain, and the measurements show why: about 97% of the time goes to the model's own generation, not to tools or context.
+
+| | |
+|---|---|
+| **Problem** | An AI agent (a model that calls tools and works through a task step by step) answers differently every run, so a change that looks faster or better may just be luck, and "faster" often quietly means worse at the job. |
+| **What I built** | A test bench on the open-source evaluation framework [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai): an offline copy of the payment-operations assistant from my [payment reconciliation project](https://github.com/Zeeekrom/payment-reconciliation-engine) (one model, three tools), 12 fixed questions (4 held out: never looked at while tuning), rule-based grading, and a report that puts pass rate, latency and tokens (the units a model reads, writes and is billed by) side by side. On it I tested three common tuning changes: trimming context, sending easy questions to a smaller model, and running tools in parallel. |
+| **Key choice** | Answers are graded by fixed written rules, not by another AI model acting as judge, so the same answer always gets the same verdict; and a change that lowers the pass rate is rejected, however much faster it is. |
+| **Results** | Baseline pass rate 83% (50 of 60 samples: 12 questions × 5 runs; 95% interval 72–91%). 0 of the 3 tuning changes proved a gain, judged on the same questions and runs by a rule set before the run. About 97% of the time is the model generating text (about 10.9 s against 0.28 s of tools per sample, from the time recorded for each call), so tuning the tools could save 2–3% at most. |
+| **My part, AI's part** | AI coding agents (Claude Code; Google's Antigravity for the first setup) wrote the code and ran the groups. I set the goal and the rules, decided how each result is checked, and accepted or rejected every change. Here that means: grading by written rules, held-out questions never edited after seeing results, and nothing published until I agreed. |
+| **What went wrong, and limits** | The grader itself was wrong twice, for example marking a correct refusal as a failure. It was caught while checking the results; both rules were fixed and all four groups re-graded (under the original grader the baseline was 75%). Limits: 12 questions × 5 runs cannot separate a 5-point difference, and only local models on an 8 GB GPU were tested. |
+| **Tools** | Python · Inspect AI · Ollama · qwen3 (8B, 4B) |
 
 > [!IMPORTANT]
 > **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
