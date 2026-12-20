@@ -66,11 +66,11 @@ The method: fix a task set (split into tuning and held-out tasks), change one va
 
 ## Next
 
-Round 2 is not chosen yet. The candidate directions are speed, quality, measurement, and a retest of routing and retries, all on local models at $0.
+The project is paused after round 1, and no round 2 is planned (decided 20 December 2026). If it restarts, the directions round 1 points to are speed, quality, measurement, and a retest of routing and retries, all on local models at $0.
 
 ## Status
 
-Round 1 complete on 13 December 2026: 4 groups, 240 samples, all on local models, $0. Round 2 has not started. No code is published here. Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
+Round 1 complete on 13 December 2026: 4 groups, 240 samples, all on local models, $0. Paused since 20 December 2026. No code is published here. Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
 
 The task set, per-sample results and source are available on request, and if you have run into the same problem, I would like to hear where you got stuck: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
