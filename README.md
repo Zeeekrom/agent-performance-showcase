@@ -16,10 +16,7 @@ Round 1 is done. Three common tuning changes were tested on a real multi-tool ag
 | **What went wrong, and limits** | The grader itself was wrong twice, for example marking a correct refusal as a failure. It was caught while checking the results; both rules were fixed and all four groups re-graded (under the original grader the baseline was 75%). Limits: 12 questions × 5 runs cannot separate a 5-point difference, and only local models on an 8 GB GPU were tested. |
 | **Tools** | Python · Inspect AI · Ollama · qwen3 (8B, 4B) |
 
-> [!IMPORTANT]
-> **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
->
-> [![Request access](https://img.shields.io/badge/Request%20access-f0b44c?style=for-the-badge)](https://invite.evanh.dev/request/) [![Already approved? Sign in →](https://img.shields.io/badge/Already%20approved%3F%20Sign%20in%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/t6/)
+> A fuller write-up of this project (design notes, diagrams, data and selected code) comes with my job applications, or [ask me for it](https://invite.evanh.dev/request/).
 
 ## The idea
 
