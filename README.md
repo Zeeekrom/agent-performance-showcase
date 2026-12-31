@@ -16,6 +16,10 @@ Round 1 is done. Three common tuning changes were tested on a real multi-tool ag
 | **What went wrong, and limits** | The grader itself was wrong twice, for example marking a correct refusal as a failure. It was caught while checking the results; both rules were fixed and all four groups re-graded (under the original grader the baseline was 75%). Limits: 12 questions × 5 runs cannot separate a 5-point difference, and only local models on an 8 GB GPU were tested. |
 | **Tools** | Python · Inspect AI · Ollama · qwen3 (8B, 4B) |
 
+<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster"></a>
+
+**One-page poster** · [中文](images/poster.zh.jpg)
+
 > [!IMPORTANT]
 > **Want the full project materials?** Design notes, diagrams, data and selected code. If you have my résumé, click “Project notes” in it to read them; or leave your email and I'll open them for you.
 >

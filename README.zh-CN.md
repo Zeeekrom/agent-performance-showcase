@@ -16,6 +16,10 @@
 | **出过的问题和局限** | 判分本身错过两次，比如把正确的拒绝判成失败。看结果时发现的；两条规则都改了，四组统一重判（按最初的判分，基线是 75%）。局限：12 题 × 5 遍分不出 5 个点左右的差别，也只测了 8 GB 显存上的本地模型。 |
 | **用了什么** | Python · Inspect AI · Ollama · qwen3（8B、4B） |
 
+<a href="images/poster.zh.jpg"><img src="images/poster.zh.jpg" width="300" alt="一页海报"></a>
+
+**一页海报** · [English](images/poster.en.jpg)
+
 > [!IMPORTANT]
 > **想看完整的项目材料？** 设计说明、结构图、数据和关键代码都在里面。如果你有我的简历，点简历里的“Project notes”就能直接查看；也可以留个邮箱，我给你开通。
 >
